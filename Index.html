@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yasmin & João Vitor 💍</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f8fb;
+  color: #2f3e46;
+}
+
+/* HEADER AQUARELA */
+header {
+  background: linear-gradient(135deg, #d6e6f2, #bcd4e6, #e3f2fd);
+  height: 100vh;
+  display: flex;
+     justify-content: center;   
+  align-items: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* MANCHAS AQUARELA */
+header::before, header::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+}
+
+header::before {
+  width: 500px;
+  height: 500px;
+  background: rgba(173,216,230,0.3);
+  top: -100px;
+  left: -100px;
+}
+
+header::after {
+  width: 400px;
+  height: 400px;
+  background: rgba(135,206,250,0.3);
+  bottom: -100px;
+  right: -100px;
+}
+
+/* FLORES ANIMADAS */
+.flower {
+  position: absolute;
+  width: 40px;
+  opacity: 0.6;
+  animation: float 8s infinite ease-in-out;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px);}
+  50% { transform: translateY(-20px);}
+  100% { transform: translateY(0px);}
+}
+
+/* CONTAINER */
+.container {
+  position: relative;
+  z-index: 2;
+}
+
+/* IMAGEM NOIVOS */
+.noivos {
+  width: 220px;
+  border-radius: 50%;
+  border: 6px solid white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+/* TEXTOS */
+h1 {
+  font-size: 2.8em;
+  margin: 0;
+}
+
+h2 {
+  color: #6c9bcf;
+}
+
+section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+/* BOTÕES */
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 25px;
+  background: #6c9bcf;
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+}
+
+/* GALERIA */
+img {
+  width: 250px;
+  margin: 10px;
+  border-radius: 15px;
+}
+
+/* CONTADOR */
+#countdown {
+      font-size: 1.5em;    
+  margin-top: 10px;
+  color: #5a86b5;
+}
+
+/* FORM */
+input, textarea {
+  padding: 10px;
+  width: 80%;
+  margin: 5px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+/* FOOTER */
+footer {
+  background: #6c9bcf;
+  color: white;
+  padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- MÚSICA -->
+<audio autoplay loop>
+  <source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mp3">
+</audio>
+
+<header>
+
+<!-- FLORES -->
+<img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" class="flower" style="top:10%; left:20%;">
+<img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" class="flower" style="bottom:15%; right:20%;">
+
+<div class="container">
+       <img class="noivos" src="https://via.placeholder.com/300">     
+
+  <h1>Yasmin & João Vitor</h1>
+          <p>20 de Novembro de 2026</p>        
+  <p id="countdown"></p>
+</div>
+
+</header>
+
+<secção>
+           <h2>Sobre Nós</h2>         
+            <p>Conte aqui a história de vocês 💙</p>          
+</seção>
+
+<secção>
+         <p>Conte aqui a história de vocês 💙</p>       
+ <a class="btn" href="https://maps.app.goo.gl/kCFiN8HVZRVohQGQ7" target="_blank"> 
+        Ver localização 📍    
+ <a> 
+</seção>
+
+<secção>
+       <h2>Confirmação de Presença</h2>     
+ <aaa class="btn" href="https://wa.me/55SEUNUMERO"> 
+         Confirmar pelo WhatsApp 📲     
+ <a> 
+</seção>
+
+<secção>
+       <h2>Lista de Presentes</h2>     
+ <a class="btn" href="#">Ver lista 🎁</a> 
+</seção>
+
+<secção>
+ <a2> Galeria</a2> 
+             <p>Conte aqui a história de vocês 💙</p>           
+ https://via.placeholder.com/250"> 
+</seção>
+
+<secção>
+        <h2>Recados 💌</h2>      
+      <tipo de entrada="texto" espaço reservado="Seu nome"><br>      
+             <p>Conte aqui a história de vocês 💙</p>           
+             <p>Conte aqui a história de vocês 💙</p>           
+</seção>
+
+<pés>
+           <p>Com amor, Yasmin & João Vitor 💙</p>         
+</pé>
+
+<script>
+// CONTAGEM REGRESSIVA
+var countDownDate = nova Data("Nov 20, 2026:00:00").getTime();
+
+var x = setInterval (função() {
+ var agora = nova data().getTime(); 
+          distância do var = contagemDownDate - agora;          
+
+          var dias = Math.floor (distância / (1000 * 60 * 60 * 24));          
+ var horas = Math.floor((distância % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)); 
+ var minutos = Math.floor (distância % (1000 * 60 * 60)) / (1000 * 60)); 
+
+ document.getElementById("contagem regressiva").innerHTML = 
+ "Faltam" + dias + " dias", + horas + "h" + minutos + "min 💙"; 
+
+}, 1000);
+</script>
+
+"Corpo"
+</html>
